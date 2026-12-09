@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <title>Sanborn Maps of Norwalk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="map-overlay.css">
+</head>
+
+<body>
+    <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-card">
+            <h2 id="modal-title">About This Map</h2>
+            <p>In the 1800's and early 1950's, the Sanborn Map Company produced detailed maps
+                of cities and towns across the United States, including their buildings and
+                infrastructure. The idea was to provide detailed information for insurance companies
+                and city planners. They have lots of incidental information, like names of residents
+                and businesses, and details like building materials.
+            </p>
+            <p>
+                This is a mosaic of several Sanborn maps (but definitely not all of them) covering
+                South Norwalk, pulled from a set of maps that were developed between the 1930s and
+                the 1950s. They cover South Norwalk, but not much of Roton Hill, since they were
+                mostly concerned with built-up areas.
+            </p>
+            <p>These maps are stretched and rotated, so they aren't always as clear as the originals.
+                To see the originals in high resolution, for Norwalk and many other cities, see the
+                <a
+                    href="https://www.loc.gov/collections/sanborn-maps/articles-and-essays/introduction-to-the-collection/">Library
+                    of Congress Sanborn Map Collection</a>.
+            </p>
+            <div class="modal-footer">
+                <button id="modal-got-it" type="button" class="got-it-btn">Got It</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        const mapName = 'sanborn';
+        const mapwarperId = 2719;
+        const mapwarperType = 'mosaics';
+        const center = [41.087903, -73.435973];
+    </script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="map-overlay.js" crossorigin=""></script>
+
+    <div id="sanborn" class="mapbox"></div>
+    <div id="slider-container-sanborn">
+        <label for="opacity-slider-sanborn">Opacity:</label>
+        <input type="range" id="opacity-slider-sanborn" min="0" max="1" step="0.01" value="0.75" />
+        <span id="opacity-value-sanborn">75%</span>
+    </div>
+</body>
+
+</html>

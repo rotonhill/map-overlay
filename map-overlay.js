@@ -51,7 +51,7 @@ function initializeInfoControl(map) {
   map.addControl(new RoundInfoControl());
 }
 
-function initializeMapOverlay(mapName, mapwarperId, center) {
+function initializeMapOverlay(mapName, resourceType, mapwarperId, center) {
   const map = L.map(mapName).setView(center || [41.087903, -73.435973], 15);
 
   // 2. Base Tile Layer (OpenStreetMap)
@@ -61,7 +61,7 @@ function initializeMapOverlay(mapName, mapwarperId, center) {
   }).addTo(map);
 
   // 3. Overlay Tile Layer (Mapwarper)
-  const mapwarperUrl = `https://mapwarper.net/maps/tile/${mapwarperId}/{z}/{x}/{y}.png`;
+  const mapwarperUrl = `https://mapwarper.net/${resourceType}/tile/${mapwarperId}/{z}/{x}/{y}.png`;
   const initialOpacity = 0.75;
 
   const mapwarperOverlay = L.tileLayer(mapwarperUrl, {
@@ -90,5 +90,6 @@ function initializeMapOverlay(mapName, mapwarperId, center) {
 }
 
 window.onload = function () {
-  initializeMapOverlay(mapName, mapwarperId, center);
+  const resourceType = typeof mapwarperType !== 'undefined' ? mapwarperType : 'maps';
+  initializeMapOverlay(mapName, resourceType, mapwarperId, center);
 };
