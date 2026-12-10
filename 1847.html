@@ -1,16 +1,18 @@
 <html>
-    <head>
-        <title>Norwalk 1847</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-            <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<head>
+    <title>Norwalk 1847</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <link rel="stylesheet" href="map-overlay.css">
-    </head>
-    <body>
+</head>
+
+<body>
     <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-card">
             <h2 id="modal-title">About This Map</h2>
             <p>This is from <b>The Principal Parts of Norwalk in the year 1847 with a
-                plan of the Ancient Settlement</b>, published by Edwin Hall. Source:
+                    plan of the Ancient Settlement</b>, published by Edwin Hall. Source:
                 <a href="https://digitalcollections.nypl.org/items/3f7441e0-3c86-0134-9afc-00505686a51c">
                     The New York Public Library Digital Collections</a>.
             </p>
@@ -19,19 +21,19 @@
             </div>
         </div>
     </div>
-<script>
-    const mapName = '1847';
-    const mapwarperId = 99350;
-    const center = [41.108875, -73.411307];
-</script>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        crossorigin=""></script>
-<script src="map-overlay.js" crossorigin=""></script>
-<div id="1847" class="mapbox"></div>
-<div id="slider-container-1847">
-    <label for="opacity-slider-1847">Opacity:</label>
-    <input type="range" id="opacity-slider-1847" min="0" max="1" step="0.01" value="0.75" />
-    <span id="opacity-value-1847">75%</span>
-</div>
-    </body>
+    <script>
+        const mapName = '1847';
+        const mapwarperId = 99350;
+        const center = [41.108875, -73.411307];
+    </script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="map-overlay.js" crossorigin=""></script>
+    <div id="1847" class="mapbox"></div>
+    <div id="slider-container-1847">
+        <label for="opacity-slider-1847">Opacity:</label>
+        <input type="range" id="opacity-slider-1847" min="0" max="1" step="0.01" value="0.75" />
+        <span id="opacity-value-1847">75%</span>
+    </div>
+</body>
+
 </html>
