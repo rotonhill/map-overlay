@@ -56,7 +56,7 @@ function initializeMapOverlay(mapName, resourceType, mapwarperId, center) {
 
   // 2. Base Tile Layer (OpenStreetMap)
   const osmBaseLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18,
+    maxZoom: 20,
     attribution: 'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
 
@@ -65,7 +65,7 @@ function initializeMapOverlay(mapName, resourceType, mapwarperId, center) {
   const initialOpacity = 0.75;
 
   const mapwarperOverlay = L.tileLayer(mapwarperUrl, {
-    maxZoom: 18,
+    maxZoom: 20,
     attribution: 'Tiles &copy; <a href="https://mapwarper.net/">Mapwarper</a>',
     opacity: initialOpacity, // Set initial opacity
     transparent: true,      // Allows the base map to show through
